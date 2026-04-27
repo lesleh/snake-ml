@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+checkpoints/*.pt
+checkpoints_az/*.pt
+watch.log
+web/node_modules/
+web/dist/
+web/public/models/*.onnx

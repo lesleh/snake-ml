@@ -1,0 +1,22 @@
+[project]
+name = "snake-ml"
+version = "0.1.0"
+description = "Snake AI trained with DQN"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "onnx>=1.15",
+    "onnxscript>=0.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["snake*"]
+
+[project.scripts]
+train = "snake.train:main"
+watch = "snake.watch:main"
+evaluate = "snake.evaluate:main"
+train-az = "snake.train_az:main"
+watch-az = "snake.watch_az:main"
+evaluate-az = "snake.evaluate_az:main"
